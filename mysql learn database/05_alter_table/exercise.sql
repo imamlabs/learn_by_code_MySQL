@@ -1,0 +1,3 @@
+-- TUGAS:
+-- a) Tambahkan kolom Status VARCHAR(20) pada Orders dengan default 'NEW'.
+-- b) Ubah nama kolom Amount di Orders menjadi TotalAmount.

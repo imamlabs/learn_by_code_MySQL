@@ -1,0 +1,1 @@
+-- TUGAS: Buat index gabungan pada Orders(CustomerID, OrderDate).

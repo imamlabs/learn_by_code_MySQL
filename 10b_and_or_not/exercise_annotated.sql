@@ -1,0 +1,2 @@
+-- a) Tampilkan Customers dari Jerman ATAU Perancis yang kota-nya TIDAK null  -- komentar asli
+-- b) Tampilkan Products dengan harga TIDAK di bawah 15 DAN TIDAK di atas 25 (pakai NOT)  -- komentar asli

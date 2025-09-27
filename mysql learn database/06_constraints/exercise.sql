@@ -1,0 +1,1 @@
+-- TUGAS: tidak ada. Baca catatan ringkas di lesson.sql

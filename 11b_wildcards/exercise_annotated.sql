@@ -1,0 +1,1 @@
+-- a) Cari Customers yang namanya memiliki tepat 5 huruf pertama apa saja diikuti 'n' (pakai LIKE dengan underscore)  -- komentar asli

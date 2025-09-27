@@ -1,0 +1,1 @@
+-- TUGAS: Buat view 'v_customer_emails' yang hanya berisi CustomerID, CustomerName, Email dari Customers.

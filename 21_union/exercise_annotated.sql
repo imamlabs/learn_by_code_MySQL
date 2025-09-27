@@ -1,0 +1,1 @@
+-- a) Gabungkan nama produk dan nama kategori ke dalam satu kolom 'name' (gunakan UNION ALL + alias)  -- komentar asli

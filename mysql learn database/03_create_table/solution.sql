@@ -1,0 +1,13 @@
+CREATE TABLE Shippers (
+  ShipperID INT PRIMARY KEY AUTO_INCREMENT,
+  ShipperName VARCHAR(100) NOT NULL,
+  Phone VARCHAR(30)
+);
+CREATE TABLE Shipments (
+  ShipmentID INT PRIMARY KEY AUTO_INCREMENT,
+  OrderID INT NOT NULL,
+  ShipperID INT NOT NULL,
+  ShippedAt DATETIME,
+  FOREIGN KEY (OrderID) REFERENCES Orders(OrderID),
+  FOREIGN KEY (ShipperID) REFERENCES Shippers(ShipperID)
+);

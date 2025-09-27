@@ -1,0 +1,4 @@
+CREATE TABLE Codes (
+  Code CHAR(2) PRIMARY KEY,
+  Country VARCHAR(50) NOT NULL
+);

@@ -1,0 +1,1 @@
+-- TUGAS: Pasang DEFAULT CURRENT_DATE pada Orders.OrderDate

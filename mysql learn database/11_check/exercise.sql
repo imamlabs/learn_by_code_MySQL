@@ -1,0 +1,1 @@
+-- TUGAS: Tambahkan CHECK pada Customers.City agar panjangnya <= 80 (LENGTH(City) <= 80)

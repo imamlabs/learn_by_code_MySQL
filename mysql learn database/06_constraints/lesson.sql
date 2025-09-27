@@ -1,0 +1,8 @@
+-- Ringkasan jenis constraint di MySQL:
+-- NOT NULL    : melarang nilai null pada kolom
+-- UNIQUE      : melarang duplikasi nilai
+-- PRIMARY KEY : UNIQUE + NOT NULL; identitas baris
+-- FOREIGN KEY : relasi antar tabel
+-- CHECK       : ekspresi kondisi yang harus true (MySQL 8+)
+-- DEFAULT     : nilai bawaan saat INSERT tidak menyertakan kolom
+-- Index bukan constraint, namun sering digunakan untuk performa & enforce UNIQUE

@@ -1,0 +1,1 @@
+-- TUGAS: Buat tabel Codes(Code CHAR(2), Country VARCHAR(50)) dengan PRIMARY KEY pada Code.

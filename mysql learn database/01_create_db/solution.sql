@@ -1,0 +1,2 @@
+DROP DATABASE IF EXISTS db_play;
+CREATE DATABASE db_play CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;

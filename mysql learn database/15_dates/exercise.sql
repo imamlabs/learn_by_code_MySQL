@@ -1,0 +1,3 @@
+-- TUGAS:
+-- a) Tampilkan semua Orders yang OrderDate dalam 30 hari terakhir dari hari ini.
+-- b) Tampilkan jumlah order per bulan (format 'YYYY-MM').

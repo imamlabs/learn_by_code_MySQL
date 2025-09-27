@@ -1,0 +1,1 @@
+-- TUGAS: Insert 3 baris Customers dan tampilkan LAST_INSERT_ID() setelah setiap insert (jalankan satu per satu).

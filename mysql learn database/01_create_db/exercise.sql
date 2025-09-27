@@ -1,0 +1,1 @@
+-- TUGAS: Buat database bernama 'db_play' dengan charset utf8mb4 dan collation utf8mb4_general_ci.

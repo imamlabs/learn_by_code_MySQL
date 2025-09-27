@@ -1,0 +1,1 @@
+-- a) Buat kombinasi semua Country dari Customers dengan semua CategoryName (gunakan CROSS JOIN)  -- komentar asli

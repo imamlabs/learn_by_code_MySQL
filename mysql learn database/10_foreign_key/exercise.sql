@@ -1,0 +1,1 @@
+-- TUGAS: Tambahkan opsi ON DELETE CASCADE pada FK Orders.CustomerID (hapus orders saat customer dihapus).

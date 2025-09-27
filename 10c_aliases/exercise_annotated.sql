@@ -1,0 +1,1 @@
+-- a) Tampilkan ProductName sebagai 'product', Price sebagai 'unit_price' dari tabel Products  -- komentar asli

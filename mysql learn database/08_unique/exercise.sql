@@ -1,0 +1,1 @@
+-- TUGAS: Buat index UNIQUE pada Customers(CustomerName, City) agar kombinasi keduanya unik.

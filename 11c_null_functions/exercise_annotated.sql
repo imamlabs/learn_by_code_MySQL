@@ -1,0 +1,1 @@
+-- a) Tampilkan CustomerName, dan 'Contact' yang mengambil ContactName jika tidak null; jika null pakai CustomerName  -- komentar asli

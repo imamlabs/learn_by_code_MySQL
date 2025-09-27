@@ -1,0 +1,1 @@
+-- a) Buat tabel copy 'EU_Customers' berisi customers yang Country IN ('Germany','UK','Sweden','France')  -- komentar asli

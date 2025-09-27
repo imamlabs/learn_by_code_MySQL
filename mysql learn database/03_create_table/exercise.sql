@@ -1,0 +1,3 @@
+-- TUGAS:
+-- a) Buat tabel Shippers(ShipperID PK AI, ShipperName NOT NULL, Phone VARCHAR(30)).
+-- b) Tambahkan tabel Shipments(ShipmentID PK AI, OrderID FK -> Orders, ShipperID FK -> Shippers, ShippedAt DATETIME).

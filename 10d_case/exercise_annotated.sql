@@ -1,0 +1,1 @@
+-- a) Tampilkan Orders dengan kolom 'size' yang: Quantity total <5 => 'small', 5-10 => 'medium', >10 => 'large'  -- komentar asli

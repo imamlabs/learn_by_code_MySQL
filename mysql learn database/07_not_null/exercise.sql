@@ -1,0 +1,1 @@
+-- TUGAS: Ubah kolom Email menjadi NOT NULL, lalu coba insert baris tanpa Email (harus gagal).

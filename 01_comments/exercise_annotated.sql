@@ -1,0 +1,2 @@
+-- Tambahkan komentar di tiap langkah query berikut lalu jalankan:  -- komentar asli
+-- SELECT CustomerName FROM Customers LIMIT 2;  -- komentar asli
